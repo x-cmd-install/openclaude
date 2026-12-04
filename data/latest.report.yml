@@ -2,28 +2,28 @@ about:
   description: "runs anywhere. uses anything"
   license: NOASSERTION
   homepage: https://openclaude.twigpine.com
-  head: 10b1498
+  head: 7f8b321
   archived: false
   latestVersion: "v0.38.0"
   latestRelease: "v0.38.0"
   latestPrerelease: ""
-  collectedAt: 2026-12-02T23:25:12Z
+  collectedAt: 2026-12-04T01:33:31Z
 timeline:
   created: 2026-04-01
-  lastCommit: 2026-12-02
+  lastCommit: 2026-12-03
   lastVersion: 2026-12-02
   lastRelease: 2026-12-02
   lastPrerelease: 
 popularity:
-  star: 34639
+  star: 34656
   watcher: 219
-  fork: 9128
+  fork: 9130
   release: 51
   contributor: 184
-  pullRequest: 1766
+  pullRequest: 1770
   issue: 689
 language:
-  TypeScript: 35690469
+  TypeScript: 35694218
   JavaScript: 266230
   Astro: 63230
   CSS: 20283
@@ -31,18 +31,18 @@ language:
   PowerShell: 5109
   Dockerfile: 1378
   Shell: 967
-totalBytes: 36058397
+totalBytes: 36062146
 recent:
   last30d:
-    since: 2026-11-02
-    release: 6
+    since: 2026-11-04
+    release: 5
     mergedPR: 0
     openPR: 0
     closedIssue: 0
     openIssue: 0
     commit: 0
   last60d:
-    since: 2026-10-03
+    since: 2026-10-05
     release: 8
     mergedPR: 0
     openPR: 0
@@ -50,7 +50,7 @@ recent:
     openIssue: 0
     commit: 0
   last90d:
-    since: 2026-09-03
+    since: 2026-09-05
     release: 9
     mergedPR: 0
     openPR: 0
@@ -58,15 +58,15 @@ recent:
     openIssue: 0
     commit: 0
   last180d:
-    since: 2026-06-05
-    release: 26
+    since: 2026-06-07
+    release: 24
     mergedPR: 0
     openPR: 0
     closedIssue: 0
     openIssue: 0
     commit: 0
   last360d:
-    since: 2025-12-07
+    since: 2025-12-09
     release: 51
     mergedPR: 0
     openPR: 0
@@ -74,7 +74,7 @@ recent:
     openIssue: 0
     commit: 0
   last720d:
-    since: 2024-12-12
+    since: 2024-12-14
     release: 51
     mergedPR: 0
     openPR: 0
@@ -83,19 +83,19 @@ recent:
     commit: 0
 total:
   release: 51
-  mergedPR: 1322
+  mergedPR: 1323
   openPR: 5
   closedIssue: 659
   openIssue: 30
-  commit: 1531
+  commit: 1535
 ---
 path: /home/runner/.x-repo/github.com/Gitlawb/openclaude
-collectedAt: 2026-12-02T23:25:18Z
+collectedAt: 2026-12-04T01:33:39Z
 loc:
   TypeScript:
-    code: 679408
+    code: 679512
     comments: 101502
-    blanks: 71402
+    blanks: 71414
     files: 2931
   Tsx:
     code: 155619
@@ -158,9 +158,9 @@ loc:
     blanks: 11
     files: 5
 total:
-  code: 846895
+  code: 846999
   comments: 123859
-  blanks: 81727
+  blanks: 81739
   files: 3740
 ---
 
