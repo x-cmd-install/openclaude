@@ -14,13 +14,13 @@ x install openclaude
 
 ## Code insight
 
-Total: **854,105** lines of code across **3699** files in the top 5 languages.
+Total: **855,378** lines of code across **3702** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| TypeScript | 687,291 | 101,965 | 71,935 | 2943 |
-| Tsx | 155,685 | 14,506 | 6,911 | 658 |
-| JavaScript | 6,959 | 313 | 606 | 49 |
+| TypeScript | 688,540 | 102,072 | 72,070 | 2946 |
+| Tsx | 155,703 | 14,507 | 6,911 | 658 |
+| JavaScript | 6,965 | 320 | 607 | 49 |
 | Svg | 2,012 | 7 | 0 | 35 |
 | Json | 876 | 0 | 0 | 14 |
 
@@ -37,22 +37,22 @@ Total: **854,105** lines of code across **3699** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 34,686 · **Forks**: 9,127 · **Open issues**: 692 · **Contributors**: 185
+- **Stars**: 34,701 · **Forks**: 9,129 · **Open issues**: 693 · **Contributors**: 185
 
 ## Totals (cumulative)
 
-- **Releases**: 51 · **Merged PRs**: 1335 · **Open PRs**: 6 · **Closed issues**: 665 · **Open issues**: 27 · **Commits**: 1602
+- **Releases**: 51 · **Merged PRs**: 1344 · **Open PRs**: 4 · **Closed issues**: 674 · **Open issues**: 19 · **Commits**: 1613
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 5 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-09 | 8 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-09 | 9 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-11 | 23 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-13 | 51 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-18 | 51 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-09 | 5 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-10 | 8 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-10 | 9 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-12 | 23 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-14 | 51 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-19 | 51 | 0 | 0 | 0 | 0 | 0 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for openclaude lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T11:27:09Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T12:22:07Z._
