@@ -37,22 +37,22 @@ Total: **862,721** lines of code across **3729** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 34,819 · **Forks**: 9,140 · **Open issues**: 704 · **Contributors**: 189
+- **Stars**: 34,823 · **Forks**: 9,142 · **Open issues**: 704 · **Contributors**: 189
 
 ## Totals (cumulative)
 
-- **Releases**: 52 · **Merged PRs**: 1373 · **Open PRs**: 3 · **Closed issues**: 691 · **Open issues**: 13 · **Commits**: 1642
+- **Releases**: 52 · **Merged PRs**: 1373 · **Open PRs**: 5 · **Closed issues**: 691 · **Open issues**: 13 · **Commits**: 1642
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 3 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-18 | 7 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-18 | 10 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-20 | 23 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-22 | 52 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-27 | 52 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-18 | 2 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-19 | 7 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-19 | 10 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-21 | 23 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-23 | 52 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-28 | 52 | 0 | 0 | 0 | 0 | 0 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for openclaude lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T06:58:37Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T06:17:00Z._
