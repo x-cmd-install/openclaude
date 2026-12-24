@@ -2,7 +2,7 @@
 
 [中文版本](./README.cn.md)
 
-runs anywhere. uses anything
+Open terminal for any LLM
 
 [![x-cmd/install — openclaude Code Quality Monitoring Repo Card](https://x-cmd.com/repo-card/openclaude.svg)](https://x-cmd.com/install/openclaude)
 
@@ -14,15 +14,15 @@ x install openclaude
 
 ## Code insight
 
-Total: **875,868** lines of code across **3778** files in the top 5 languages.
+Total: **878,172** lines of code across **3788** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| TypeScript | 707,717 | 104,075 | 73,716 | 3019 |
-| Tsx | 156,972 | 14,597 | 7,009 | 660 |
+| TypeScript | 709,989 | 104,238 | 73,952 | 3028 |
+| Tsx | 157,000 | 14,601 | 7,009 | 660 |
 | JavaScript | 6,965 | 320 | 607 | 49 |
 | Svg | 2,009 | 7 | 0 | 35 |
-| Json | 921 | 0 | 0 | 15 |
+| Json | 925 | 0 | 0 | 16 |
 
 ## Source
 
@@ -33,26 +33,26 @@ Total: **875,868** lines of code across **3778** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.39.1` (2026-12-21)
-- **Last commit**: 2026-12-23
+- **Last commit**: 2026-12-24
 
 ## Popularity
 
-- **Stars**: 34,883 · **Forks**: 9,130 · **Open issues**: 709 · **Contributors**: 190
+- **Stars**: 34,881 · **Forks**: 9,134 · **Open issues**: 714 · **Contributors**: 190
 
 ## Totals (cumulative)
 
-- **Releases**: 53 · **Merged PRs**: 1394 · **Open PRs**: 6 · **Closed issues**: 693 · **Open issues**: 16 · **Commits**: 1663
+- **Releases**: 53 · **Merged PRs**: 1411 · **Open PRs**: 17 · **Closed issues**: 697 · **Open issues**: 17 · **Commits**: 1680
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 3 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-24 | 8 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-24 | 10 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-26 | 22 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-28 | 53 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2025-01-02 | 53 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-24 | 3 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-25 | 8 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-25 | 10 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-27 | 22 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-29 | 53 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2025-01-03 | 53 | 0 | 0 | 0 | 0 | 0 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for openclaude lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T07:10:30Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T06:46:25Z._
