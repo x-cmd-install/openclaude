@@ -37,22 +37,26 @@ Total: **878,215** lines of code across **3788** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 34,881 · **Forks**: 9,131 · **Open issues**: 731 · **Contributors**: 190
+- **Stars**: 34,886 · **Forks**: 9,132 · **Open issues**: 732 · **Contributors**: 190
 
 ## Totals (cumulative)
 
-- **Releases**: 53 · **Merged PRs**: 1415 · **Open PRs**: 26 · **Closed issues**: 699 · **Open issues**: 32 · **Commits**: 1684
+- **Releases**: 53 · **Merged PRs**: 1415 · **Open PRs**: 36 · **Closed issues**: 699 · **Open issues**: 33 · **Commits**: 1684
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 3 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-27 | 8 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-27 | 10 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-29 | 22 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-31 | 53 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2025-01-05 | 53 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-27 | 3 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-28 | 8 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-28 | 10 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-30 | 22 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2026-01-01 | 53 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2025-01-06 | 53 | 0 | 0 | 0 | 0 | 0 |
+
+## Distribution status
+
+Reported by **3** distros on [repology.org](https://repology.org/project/openclaude). **1** are ✅ on the latest upstream release, **2** are ⚠️ on an older version.
 
 ## Improve this data
 
@@ -63,4 +67,4 @@ Install metadata for openclaude lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261226.yml` · 2026-12-26T06:50:34Z._
+_Snapshot: `data/card/261227.yml` · 2026-12-27T06:34:38Z._
