@@ -2,7 +2,7 @@
   srcname: app-vibe/openclaude
   binname: openclaude
   visiblename: openclaude
-  version: 0.36.0
+  version: 0.38.0
   origversion: null
   status: outdated
   summary: CLI agentic AI-coding assistant
@@ -14,9 +14,22 @@
   srcname: openclaude
   binname: openclaude
   visiblename: openclaude
+  version: 0.39.1
+  origversion: 0.39.1-1
+  status: newest
+  summary: OpenClaude is an open-source coding-agent CLI for cloud and local model providers.
+  maintainers:
+    - amog-us@aur
+  licenses:
+    - custom
+    - MIT
+- repo: vaur
+  srcname: openclaude
+  binname: openclaude
+  visiblename: openclaude
   version: 0.37.0
   origversion: 0.37.0-1
-  status: newest
+  status: outdated
   summary: OpenClaude is an open-source coding-agent CLI for cloud and local model providers.
   maintainers:
     - amog-us@aur
