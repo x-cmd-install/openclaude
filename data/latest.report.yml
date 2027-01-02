@@ -7,7 +7,7 @@ about:
   latestVersion: "v0.40.0"
   latestRelease: "v0.40.0"
   latestPrerelease: ""
-  collectedAt: 2027-01-01T07:41:00Z
+  collectedAt: 2027-01-02T07:11:36Z
 timeline:
   created: 2026-04-01
   lastCommit: 2026-12-31
@@ -15,9 +15,9 @@ timeline:
   lastRelease: 2026-12-28
   lastPrerelease: 
 popularity:
-  star: 34902
+  star: 34911
   watcher: 222
-  fork: 9124
+  fork: 9119
   release: 54
   contributor: 199
   pullRequest: 1946
@@ -33,23 +33,23 @@ language:
 totalBytes: 38054175
 recent:
   last30d:
-    since: 2026-12-02
-    release: 4
+    since: 2026-12-03
+    release: 3
     mergedPR: 0
     openPR: 0
     closedIssue: 0
     openIssue: 0
     commit: 0
   last60d:
-    since: 2026-11-02
-    release: 9
+    since: 2026-11-03
+    release: 8
     mergedPR: 0
     openPR: 0
     closedIssue: 0
     openIssue: 0
     commit: 0
   last90d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 11
     mergedPR: 0
     openPR: 0
@@ -57,7 +57,7 @@ recent:
     openIssue: 0
     commit: 0
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 22
     mergedPR: 0
     openPR: 0
@@ -65,7 +65,7 @@ recent:
     openIssue: 0
     commit: 0
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 54
     mergedPR: 0
     openPR: 0
@@ -73,7 +73,7 @@ recent:
     openIssue: 0
     commit: 0
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 54
     mergedPR: 0
     openPR: 0
@@ -89,7 +89,7 @@ total:
   commit: 1751
 ---
 path: /home/runner/.x-repo/github.com/Gitlawb/openclaude
-collectedAt: 2027-01-01T07:41:08Z
+collectedAt: 2027-01-02T07:11:42Z
 loc:
   TypeScript:
     code: 723362
